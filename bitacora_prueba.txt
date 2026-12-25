@@ -1,0 +1,205 @@
+
+===== SISTEMA BANCARIO =====
+1. Iniciar sesion
+0. Salir
+Opcion: 1
+Usuario: admin
+Clave: admin123
+
+Bienvenido, Administrador principal (Administrador)
+
+=== MENU ADMINISTRADOR ===
+1. Crear trabajador
+2. Listar trabajadores
+3. Desactivar trabajador
+0. Cerrar sesion
+Opcion: 1
+Usuario: laura
+Clave: 1234
+Nombre: Laura Gomez
+Cargo: Asesora
+  Trabajador creado.
+
+=== MENU ADMINISTRADOR ===
+1. Crear trabajador
+2. Listar trabajadores
+3. Desactivar trabajador
+0. Cerrar sesion
+Opcion: 2
+  laura - Laura Gomez - Asesora - ACTIVO
+
+=== MENU ADMINISTRADOR ===
+1. Crear trabajador
+2. Listar trabajadores
+3. Desactivar trabajador
+0. Cerrar sesion
+Opcion: 0
+
+===== SISTEMA BANCARIO =====
+1. Iniciar sesion
+0. Salir
+Opcion: 1
+Usuario: laura
+Clave: 1234
+
+Bienvenido, Laura Gomez (Trabajador)
+
+=== MENU TRABAJADOR ===
+1. Crear cliente
+2. Abrir cuenta
+3. Listar clientes y cuentas
+4. Bloquear / desbloquear cuenta
+0. Cerrar sesion
+Opcion: 1
+Documento: 1001
+Nombre: Carlos Perez
+Telefono: 3001234567
+Usuario de acceso: carlos
+Clave de acceso: abcd
+  Cliente creado.
+
+=== MENU TRABAJADOR ===
+1. Crear cliente
+2. Abrir cuenta
+3. Listar clientes y cuentas
+4. Bloquear / desbloquear cuenta
+0. Cerrar sesion
+Opcion: 2
+Documento del cliente: 1001
+1. Ahorros
+2. Corriente
+Tipo de cuenta: 1
+Deposito inicial: 800000
+  Cuenta 1001 creada para Carlos Perez.
+
+=== MENU TRABAJADOR ===
+1. Crear cliente
+2. Abrir cuenta
+3. Listar clientes y cuentas
+4. Bloquear / desbloquear cuenta
+0. Cerrar sesion
+Opcion: 2
+Documento del cliente: 1001
+1. Ahorros
+2. Corriente
+Tipo de cuenta: 2
+Deposito inicial: 200000
+  Cuenta 1002 creada para Carlos Perez.
+
+=== MENU TRABAJADOR ===
+1. Crear cliente
+2. Abrir cuenta
+3. Listar clientes y cuentas
+4. Bloquear / desbloquear cuenta
+0. Cerrar sesion
+Opcion: 3
+
+Carlos Perez | Documento: 1001 | Telefono: 3001234567 | Usuario: carlos
+  1. 1001 - Ahorros - ACTIVA - Saldo: $800000
+  2. 1002 - Corriente - ACTIVA - Saldo: $200000
+
+=== MENU TRABAJADOR ===
+1. Crear cliente
+2. Abrir cuenta
+3. Listar clientes y cuentas
+4. Bloquear / desbloquear cuenta
+0. Cerrar sesion
+Opcion: 0
+
+===== SISTEMA BANCARIO =====
+1. Iniciar sesion
+0. Salir
+Opcion: 1
+Usuario: carlos
+Clave: abcd
+
+Bienvenido, Carlos Perez (Cliente)
+
+=== MENU CLIENTE ===
+1. Consultar saldos
+2. Transferir entre mis cuentas
+3. Ver movimientos
+0. Cerrar sesion
+Opcion: 1
+
+  Cuenta 1001 (Ahorros) - ACTIVA
+    Saldo disponible: $800000
+    Saldo contable:   $800000
+    Saldo bloqueado:  $0
+
+  Cuenta 1002 (Corriente) - ACTIVA
+    Saldo disponible: $200000
+    Saldo contable:   $200000
+    Saldo bloqueado:  $0
+    Cupo de sobregiro: $500000 (usado: $0, libre: $500000)
+
+=== MENU CLIENTE ===
+1. Consultar saldos
+2. Transferir entre mis cuentas
+3. Ver movimientos
+0. Cerrar sesion
+Opcion: 2
+  1. 1001 - Ahorros - ACTIVA - Saldo: $800000
+  2. 1002 - Corriente - ACTIVA - Saldo: $200000
+Cuenta de origen: 1
+Cuenta de destino: 2
+Monto: 150000
+  APLICADA: transferencia de $150000 sin costo.
+
+=== MENU CLIENTE ===
+1. Consultar saldos
+2. Transferir entre mis cuentas
+3. Ver movimientos
+0. Cerrar sesion
+Opcion: 1
+
+  Cuenta 1001 (Ahorros) - ACTIVA
+    Saldo disponible: $650000
+    Saldo contable:   $650000
+    Saldo bloqueado:  $0
+
+  Cuenta 1002 (Corriente) - ACTIVA
+    Saldo disponible: $350000
+    Saldo contable:   $350000
+    Saldo bloqueado:  $0
+    Cupo de sobregiro: $500000 (usado: $0, libre: $500000)
+
+=== MENU CLIENTE ===
+1. Consultar saldos
+2. Transferir entre mis cuentas
+3. Ver movimientos
+0. Cerrar sesion
+Opcion: 3
+  1. 1001 - Ahorros - ACTIVA - Saldo: $650000
+  2. 1002 - Corriente - ACTIVA - Saldo: $350000
+Numero de la lista: 1
+
+  Movimientos de la cuenta 1001:
+  2026-12-25 16:21:06 | CREDITO | $800000 | Deposito de apertura | APLICADA
+  2026-12-25 16:21:08 | DEBITO | $150000 | Transferencia a cuenta 1002 | APLICADA
+
+=== MENU CLIENTE ===
+1. Consultar saldos
+2. Transferir entre mis cuentas
+3. Ver movimientos
+0. Cerrar sesion
+Opcion: 2
+  1. 1001 - Ahorros - ACTIVA - Saldo: $650000
+  2. 1002 - Corriente - ACTIVA - Saldo: $350000
+Cuenta de origen: 1
+Cuenta de destino: 2
+Monto: 900000
+  RECHAZADA: fondos insuficientes.
+
+=== MENU CLIENTE ===
+1. Consultar saldos
+2. Transferir entre mis cuentas
+3. Ver movimientos
+0. Cerrar sesion
+Opcion: 0
+
+===== SISTEMA BANCARIO =====
+1. Iniciar sesion
+0. Salir
+Opcion: 0
+Hasta pronto.
