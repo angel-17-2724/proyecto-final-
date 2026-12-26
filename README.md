@@ -3,16 +3,6 @@
 ## Compilar y ejecutar
 Abrir una terminal dentro de la carpeta `SistemaBancario`.
 
-Linux / macOS:
-
-    g++ -std=c++17 -Iinclude main.cpp src/*.cpp -o banco
-    ./banco
-
-Windows (PowerShell o CMD con MinGW):
-
-    g++ -std=c++17 -Iinclude main.cpp src/Utilidades.cpp src/Movimiento.cpp src/Cuenta.cpp src/CuentaAhorros.cpp src/CuentaCorriente.cpp src/Usuario.cpp src/Admin.cpp src/Trabajador.cpp src/Cliente.cpp src/Banco.cpp src/MenuAdmin.cpp src/MenuTrabajador.cpp src/MenuCliente.cpp -o banco.exe
-    .\banco.exe
-
 ## Administrador semilla
 Usuario `admin`, clave `admin123`.
 
@@ -37,4 +27,4 @@ bolsillos, cheques, tarjeta debito, seguridad ni PQR. Los datos se guardan solo 
 - Ahorros no permite girar mas que el saldo; corriente tiene sobregiro de $500000.
 
 ## Evidencia de ejecucion
-Ver `bitacora_prueba.txt`, con una prueba de los tres roles.
+profe en el documento de `bitacora_prueba.txt`,  hay una prueba con los tres roles, se me olvido aclarar que no pude terminar el proyecto al 100 % pues la verdad no pude hacerlo todo, por eso decidi hacer el proyectocon una prueba de los tres roles que son los puntos 10-11-12.
